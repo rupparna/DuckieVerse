@@ -1,0 +1,511 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html{
+
+    scroll-behavior: smooth;
+
+}
+body{
+
+    min-height: 100vh;
+}
+
+:root{
+    --sky:#DFF4FF;
+    --water:#9ED8F5;
+    --duck:#FFD54A;
+    --beak:#FF8F3D;
+    --grass:#8ED081;
+
+    --text:#2D3748;
+
+    --white:#FFFFFF;
+
+    --card:rgba(255,255,255,.55);
+}
+
+body{
+    font-family: "Nunito", sans-serif;
+    background: linear-gradient(to bottom, 
+var(--sky) 0%, var(--water) 50%, var(--grass) 100%);
+overflow-x: hidden;
+color: var(--text);
+}
+
+.hero{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+
+}
+
+.tag{
+    background: rgba(255,255,255,.65);
+    padding: .7rem 1.5rem;
+    border-radius: 999px;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    
+}
+.tag{
+    margin-bottom: 2.5rem;
+}
+h1{
+
+   font-family: "Winky Rough", cursive;
+    font-size: clamp(4rem, 9vw, 7rem);
+
+    color: #ff9726;
+
+    text-shadow:
+        0 4px 0 #ffcf66,
+        0 12px 30px rgba(255,153,0,.25);
+
+    margin-bottom: 1.5rem;
+}
+h1{
+
+    animation:floatLogo 4s ease-in-out infinite;
+
+}
+
+.subtitle{
+    font-size: 1.3rem;
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+button{
+    background: linear-gradient(
+        135deg,
+        #FFD95A,
+        #FFC93C
+    );
+
+    border: none;
+    border-radius: 999px;
+
+    padding: 18px 42px;
+
+    font-family: "Fredoka", sans-serif;
+    font-size: 1.2rem;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+
+    box-shadow: 0 12px 25px rgba(0,0,0,.15);
+}
+
+
+button:hover{
+    transform: translateY(-6px) scale(1.05);
+
+    box-shadow:
+        0 20px 40px rgba(255,180,0,.35);
+}
+
+.cloud{
+
+    position:absolute;
+
+    width:220px;
+
+    opacity:.9;
+
+    pointer-events:none;
+
+}
+.cloud1{
+
+    top:70px;
+
+    left:-250px;
+
+    animation:cloudMove 45s linear infinite;
+
+}
+.cloud2{
+
+    top:180px;
+
+    left:-350px;
+
+    width:180px;
+
+    animation:cloudMove 60s linear infinite;
+
+}
+.cloud3{
+
+    top:120px;
+
+    left:-500px;
+
+    width:260px;
+
+    animation:cloudMove 52s linear infinite;
+
+}
+@keyframes cloudMove{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(1800px);
+
+    }
+
+}
+
+.sun{
+    position: absolute;
+    top: 40px;
+    right: 60px;
+
+    width: 130px;
+
+    animation: sunFloat 6s ease-in-out infinite;
+    z-index: 0;
+}
+
+@keyframes sunFloat{
+    0%,100%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-12px);
+    }
+}
+.sparkle{
+    position: absolute;
+    width: 24px;
+
+    animation: twinkle 3s ease-in-out infinite;
+}
+.s1{
+    top:120px;
+    left:18%;
+}
+
+.s2{
+    top:220px;
+    right:20%;
+    animation-delay:1s;
+}
+
+.s3{
+    top:90px;
+    left:72%;
+    animation-delay:2s;
+}
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.3;
+        transform:scale(.8) rotate(0deg);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.2) rotate(180deg);
+    }
+
+}
+.waves{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:1;
+}
+.pad{
+
+    position:absolute;
+
+    width:90px;
+
+    bottom:55px;
+
+    animation:floatPad 5s ease-in-out infinite;
+
+    z-index:2;
+}
+.p1{
+    left:18%;
+}
+
+.p2{
+    right:20%;
+    animation-delay:2s;
+}
+
+.wiggle{
+    animation: wiggle 0.7s ease;
+}
+
+@keyframes wiggle {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    20% {
+        transform: rotate(-10deg);
+    }
+
+    40% {
+        transform: rotate(10deg);
+    }
+
+    60% {
+        transform: rotate(-8deg);
+    }
+
+    80% {
+        transform: rotate(8deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+.baby{
+
+    position:absolute;
+
+    width:70px;
+
+    bottom:80px;
+
+    animation:duckFloat 4s ease-in-out infinite;
+
+    z-index:3;
+}
+.b1{
+    left:35%;
+}
+
+.b2{
+    right:35%;
+    animation-delay:1.5s;
+}
+@keyframes duckFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+}
+.hero{
+    position: relative;
+    z-index: 9999;
+}
+
+.egg-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.3s;
+
+    z-index:10;
+
+}
+
+.egg-overlay.show{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+.egg{
+    width: 200px;
+    cursor: pointer;
+
+}
+
+.egg-overlay.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+.wiggle{
+    animation: wiggle .7s ease;
+}
+@keyframes wiggle{
+
+    0%{
+
+        transform:rotate(0deg);
+
+    }
+
+    20%{
+
+        transform:rotate(-10deg);
+
+    }
+
+    40%{
+
+        transform:rotate(10deg);
+
+    }
+
+    60%{
+
+        transform:rotate(-8deg);
+
+    }
+
+    80%{
+
+        transform:rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:rotate(0deg);
+
+    }
+
+}
+.duck-display{
+
+    display:none;
+
+    position:relative;
+
+    width:260px;
+    height:260px;
+
+    margin:40px auto;
+
+}
+
+
+
+.duck-base{
+
+    position:absolute;
+
+    width:220px;
+
+    left:20px;
+
+    bottom:0;
+
+}
+
+.hat{
+
+    position:absolute;
+
+    width:95px;
+
+    top:2px;
+
+    left:82px;
+
+}
+
+.glasses{
+
+    position:absolute;
+
+    width:68px;
+
+    top:82px;
+
+    left:96px;
+
+}
+
+.flower{
+
+    position:absolute;
+
+    width:40px;
+
+    top:25px;
+
+    left:150px;
+
+}
+
+.duck-card{
+
+    display:none;
+
+    margin-top:25px;
+
+    background:rgba(255,255,255,.75);
+
+    padding:18px 30px;
+
+    border-radius:20px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.duck-card h2{
+
+    font-family:"Winky Rough",cursive;
+
+    color:#ff9726;
+
+    font-size:2rem;
+
+}
+
+.duck-card p{
+
+    margin-top:8px;
+
+    font-weight:700;
+
+}

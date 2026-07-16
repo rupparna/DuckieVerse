@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+
+<polygon
+points="35,68 45,36 60,54 75,36 85,68"
+fill="#FFE066"
+stroke="#D89E00"
+stroke-width="3"/>
+
+<rect
+x="35"
+y="68"
+width="50"
+height="10"
+rx="3"
+fill="#F4B400"/>
+
+<circle cx="45" cy="36" r="5" fill="#FF4D6D"/>
+<circle cx="60" cy="54" r="5" fill="#4CC9F0"/>
+<circle cx="75" cy="36" r="5" fill="#9D4EDD"/>
+
+</svg>

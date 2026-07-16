@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+
+<circle
+cx="45"
+cy="60"
+r="12"
+fill="none"
+stroke="#2D3748"
+stroke-width="3"/>
+
+<circle
+cx="75"
+cy="60"
+r="12"
+fill="none"
+stroke="#2D3748"
+stroke-width="3"/>
+
+<line
+x1="57"
+y1="60"
+x2="63"
+y2="60"
+stroke="#2D3748"
+stroke-width="3"/>
+
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+
+<ellipse
+cx="95"
+cy="105"
+rx="55"
+ry="42"
+fill="#FFD54A"/>
+
+<circle
+cx="62"
+cy="72"
+r="28"
+fill="#FFD54A"/>
+
+<circle
+cx="54"
+cy="68"
+r="4"
+fill="#2D3748"/>
+
+<polygon
+points="25,72 48,64 48,80"
+fill="#FF8F3D"/>
+
+<circle
+cx="118"
+cy="112"
+r="8"
+fill="#FFF5B0"/>
+
+</svg>
